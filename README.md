@@ -112,6 +112,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/latikaray/my_leetcode_log/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0118-pascals-triangle](https://github.com/latikaray/my_leetcode_log/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0119-pascals-triangle-ii) |
+| [0120-triangle](https://github.com/latikaray/my_leetcode_log/tree/master/0120-triangle) |
 | [0139-word-break](https://github.com/latikaray/my_leetcode_log/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/latikaray/my_leetcode_log/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/latikaray/my_leetcode_log/tree/master/0169-majority-element) |
@@ -172,6 +173,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0085-maximal-rectangle](https://github.com/latikaray/my_leetcode_log/tree/master/0085-maximal-rectangle) |
 | [0118-pascals-triangle](https://github.com/latikaray/my_leetcode_log/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0119-pascals-triangle-ii) |
+| [0120-triangle](https://github.com/latikaray/my_leetcode_log/tree/master/0120-triangle) |
 | [0139-word-break](https://github.com/latikaray/my_leetcode_log/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/latikaray/my_leetcode_log/tree/master/0152-maximum-product-subarray) |
 | [0279-perfect-squares](https://github.com/latikaray/my_leetcode_log/tree/master/0279-perfect-squares) |
