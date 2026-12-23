@@ -123,6 +123,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0139-word-break](https://github.com/latikaray/my_leetcode_log/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0140-word-break-ii) |
 | [0149-max-points-on-a-line](https://github.com/latikaray/my_leetcode_log/tree/master/0149-max-points-on-a-line) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/latikaray/my_leetcode_log/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/latikaray/my_leetcode_log/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/latikaray/my_leetcode_log/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/latikaray/my_leetcode_log/tree/master/0189-rotate-array) |
@@ -227,6 +228,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0084-largest-rectangle-in-histogram](https://github.com/latikaray/my_leetcode_log/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/latikaray/my_leetcode_log/tree/master/0085-maximal-rectangle) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/latikaray/my_leetcode_log/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/latikaray/my_leetcode_log/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Two Pointers
 |  |
 | ------- |
@@ -318,6 +320,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | ------- |
 | [0070-climbing-stairs](https://github.com/latikaray/my_leetcode_log/tree/master/0070-climbing-stairs) |
 | [0149-max-points-on-a-line](https://github.com/latikaray/my_leetcode_log/tree/master/0149-max-points-on-a-line) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/latikaray/my_leetcode_log/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/latikaray/my_leetcode_log/tree/master/0189-rotate-array) |
 | [0279-perfect-squares](https://github.com/latikaray/my_leetcode_log/tree/master/0279-perfect-squares) |
 | [2029-stone-game-ix](https://github.com/latikaray/my_leetcode_log/tree/master/2029-stone-game-ix) |
