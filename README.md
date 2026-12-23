@@ -79,6 +79,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 ## Array
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/latikaray/my_leetcode_log/tree/master/0014-longest-common-prefix) |
 | [0031-next-permutation](https://github.com/latikaray/my_leetcode_log/tree/master/0031-next-permutation) |
 | [0041-first-missing-positive](https://github.com/latikaray/my_leetcode_log/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0045-jump-game-ii) |
@@ -283,6 +284,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 ## String
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/latikaray/my_leetcode_log/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/latikaray/my_leetcode_log/tree/master/0049-group-anagrams) |
 | [0139-word-break](https://github.com/latikaray/my_leetcode_log/tree/master/0139-word-break) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/latikaray/my_leetcode_log/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -334,6 +336,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 ## Trie
 |  |
 | ------- |
+| [0014-longest-common-prefix](https://github.com/latikaray/my_leetcode_log/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/latikaray/my_leetcode_log/tree/master/0139-word-break) |
 ## Design
 |  |
