@@ -127,6 +127,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0150-evaluate-reverse-polish-notation](https://github.com/latikaray/my_leetcode_log/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/latikaray/my_leetcode_log/tree/master/0152-maximum-product-subarray) |
 | [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
+| [0164-maximum-gap](https://github.com/latikaray/my_leetcode_log/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/latikaray/my_leetcode_log/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/latikaray/my_leetcode_log/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/latikaray/my_leetcode_log/tree/master/0200-number-of-islands) |
@@ -279,6 +280,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0056-merge-intervals](https://github.com/latikaray/my_leetcode_log/tree/master/0056-merge-intervals) |
 | [0088-merge-sorted-array](https://github.com/latikaray/my_leetcode_log/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/latikaray/my_leetcode_log/tree/master/0148-sort-list) |
+| [0164-maximum-gap](https://github.com/latikaray/my_leetcode_log/tree/master/0164-maximum-gap) |
 | [0169-majority-element](https://github.com/latikaray/my_leetcode_log/tree/master/0169-majority-element) |
 | [0295-find-median-from-data-stream](https://github.com/latikaray/my_leetcode_log/tree/master/0295-find-median-from-data-stream) |
 | [0347-top-k-frequent-elements](https://github.com/latikaray/my_leetcode_log/tree/master/0347-top-k-frequent-elements) |
@@ -427,6 +429,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 ## Bucket Sort
 |  |
 | ------- |
+| [0164-maximum-gap](https://github.com/latikaray/my_leetcode_log/tree/master/0164-maximum-gap) |
 | [0347-top-k-frequent-elements](https://github.com/latikaray/my_leetcode_log/tree/master/0347-top-k-frequent-elements) |
 ## Quickselect
 |  |
@@ -494,4 +497,12 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/latikaray/my_leetcode_log/tree/master/0149-max-points-on-a-line) |
+## Radix Sort
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/latikaray/my_leetcode_log/tree/master/0164-maximum-gap) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0164-maximum-gap](https://github.com/latikaray/my_leetcode_log/tree/master/0164-maximum-gap) |
 <!---LeetCode Topics End-->
