@@ -81,6 +81,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | ------- |
 | [0014-longest-common-prefix](https://github.com/latikaray/my_leetcode_log/tree/master/0014-longest-common-prefix) |
 | [0016-3sum-closest](https://github.com/latikaray/my_leetcode_log/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/latikaray/my_leetcode_log/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/latikaray/my_leetcode_log/tree/master/0031-next-permutation) |
 | [0041-first-missing-positive](https://github.com/latikaray/my_leetcode_log/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0045-jump-game-ii) |
@@ -183,6 +184,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/latikaray/my_leetcode_log/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/latikaray/my_leetcode_log/tree/master/0018-4sum) |
 | [0031-next-permutation](https://github.com/latikaray/my_leetcode_log/tree/master/0031-next-permutation) |
 | [0148-sort-list](https://github.com/latikaray/my_leetcode_log/tree/master/0148-sort-list) |
 | [0189-rotate-array](https://github.com/latikaray/my_leetcode_log/tree/master/0189-rotate-array) |
@@ -212,6 +214,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 |  |
 | ------- |
 | [0016-3sum-closest](https://github.com/latikaray/my_leetcode_log/tree/master/0016-3sum-closest) |
+| [0018-4sum](https://github.com/latikaray/my_leetcode_log/tree/master/0018-4sum) |
 | [0049-group-anagrams](https://github.com/latikaray/my_leetcode_log/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/latikaray/my_leetcode_log/tree/master/0056-merge-intervals) |
 | [0148-sort-list](https://github.com/latikaray/my_leetcode_log/tree/master/0148-sort-list) |
