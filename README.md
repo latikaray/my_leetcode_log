@@ -121,6 +121,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0135-candy](https://github.com/latikaray/my_leetcode_log/tree/master/0135-candy) |
 | [0137-single-number-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/latikaray/my_leetcode_log/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/latikaray/my_leetcode_log/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/latikaray/my_leetcode_log/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/latikaray/my_leetcode_log/tree/master/0189-rotate-array) |
@@ -152,6 +153,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/latikaray/my_leetcode_log/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0138-copy-list-with-random-pointer](https://github.com/latikaray/my_leetcode_log/tree/master/0138-copy-list-with-random-pointer) |
 | [0139-word-break](https://github.com/latikaray/my_leetcode_log/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0140-word-break-ii) |
 | [0146-lru-cache](https://github.com/latikaray/my_leetcode_log/tree/master/0146-lru-cache) |
 | [0169-majority-element](https://github.com/latikaray/my_leetcode_log/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/latikaray/my_leetcode_log/tree/master/0347-top-k-frequent-elements) |
@@ -184,6 +186,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/latikaray/my_leetcode_log/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0139-word-break](https://github.com/latikaray/my_leetcode_log/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0140-word-break-ii) |
 | [0152-maximum-product-subarray](https://github.com/latikaray/my_leetcode_log/tree/master/0152-maximum-product-subarray) |
 | [0279-perfect-squares](https://github.com/latikaray/my_leetcode_log/tree/master/0279-perfect-squares) |
 | [0300-longest-increasing-subsequence](https://github.com/latikaray/my_leetcode_log/tree/master/0300-longest-increasing-subsequence) |
@@ -348,6 +351,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0049-group-anagrams](https://github.com/latikaray/my_leetcode_log/tree/master/0049-group-anagrams) |
 | [0068-text-justification](https://github.com/latikaray/my_leetcode_log/tree/master/0068-text-justification) |
 | [0139-word-break](https://github.com/latikaray/my_leetcode_log/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0140-word-break-ii) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/latikaray/my_leetcode_log/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0763-partition-labels](https://github.com/latikaray/my_leetcode_log/tree/master/0763-partition-labels) |
 | [2213-longest-substring-of-one-repeating-character](https://github.com/latikaray/my_leetcode_log/tree/master/2213-longest-substring-of-one-repeating-character) |
@@ -363,6 +367,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | ------- |
 | [0070-climbing-stairs](https://github.com/latikaray/my_leetcode_log/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/latikaray/my_leetcode_log/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0140-word-break-ii) |
 ## Topological Sort
 |  |
 | ------- |
@@ -401,6 +406,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | ------- |
 | [0014-longest-common-prefix](https://github.com/latikaray/my_leetcode_log/tree/master/0014-longest-common-prefix) |
 | [0139-word-break](https://github.com/latikaray/my_leetcode_log/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0140-word-break-ii) |
 ## Design
 |  |
 | ------- |
@@ -438,6 +444,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0040-combination-sum-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0040-combination-sum-ii) |
 | [0047-permutations-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0047-permutations-ii) |
 | [0090-subsets-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0090-subsets-ii) |
+| [0140-word-break-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0140-word-break-ii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/latikaray/my_leetcode_log/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Ordered Set
 |  |
