@@ -64,6 +64,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 |  |
 | ------- |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0081-search-in-rotated-sorted-array-ii) |
+| [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/latikaray/https-github.com-latikaray-my_leetcode_log/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0240-search-a-2d-matrix-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0240-search-a-2d-matrix-ii) |
 | [0300-longest-increasing-subsequence](https://github.com/latikaray/my_leetcode_log/tree/master/0300-longest-increasing-subsequence) |
@@ -125,6 +126,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0149-max-points-on-a-line](https://github.com/latikaray/my_leetcode_log/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/latikaray/my_leetcode_log/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/latikaray/my_leetcode_log/tree/master/0152-maximum-product-subarray) |
+| [0154-find-minimum-in-rotated-sorted-array-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0154-find-minimum-in-rotated-sorted-array-ii) |
 | [0169-majority-element](https://github.com/latikaray/my_leetcode_log/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/latikaray/my_leetcode_log/tree/master/0189-rotate-array) |
 | [0200-number-of-islands](https://github.com/latikaray/my_leetcode_log/tree/master/0200-number-of-islands) |
