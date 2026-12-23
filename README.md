@@ -52,6 +52,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 |  |
 | ------- |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/latikaray/my_leetcode_log/tree/master/0114-flatten-binary-tree-to-linked-list) |
+| [0130-surrounded-regions](https://github.com/latikaray/my_leetcode_log/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/latikaray/my_leetcode_log/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/latikaray/my_leetcode_log/tree/master/0207-course-schedule) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/latikaray/https-github.com-latikaray-my_leetcode_log/tree/master/0230-kth-smallest-element-in-a-bst) |
@@ -115,6 +116,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0120-triangle](https://github.com/latikaray/my_leetcode_log/tree/master/0120-triangle) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/latikaray/my_leetcode_log/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
+| [0130-surrounded-regions](https://github.com/latikaray/my_leetcode_log/tree/master/0130-surrounded-regions) |
 | [0139-word-break](https://github.com/latikaray/my_leetcode_log/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/latikaray/my_leetcode_log/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/latikaray/my_leetcode_log/tree/master/0169-majority-element) |
@@ -197,6 +199,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0064-minimum-path-sum](https://github.com/latikaray/my_leetcode_log/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/latikaray/my_leetcode_log/tree/master/0073-set-matrix-zeroes) |
 | [0085-maximal-rectangle](https://github.com/latikaray/my_leetcode_log/tree/master/0085-maximal-rectangle) |
+| [0130-surrounded-regions](https://github.com/latikaray/my_leetcode_log/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/latikaray/my_leetcode_log/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0240-search-a-2d-matrix-ii) |
 | [0741-cherry-pickup](https://github.com/latikaray/my_leetcode_log/tree/master/0741-cherry-pickup) |
@@ -269,6 +272,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 ## Breadth-First Search
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/latikaray/my_leetcode_log/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/latikaray/my_leetcode_log/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/latikaray/my_leetcode_log/tree/master/0207-course-schedule) |
 | [0279-perfect-squares](https://github.com/latikaray/my_leetcode_log/tree/master/0279-perfect-squares) |
@@ -277,6 +281,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 ## Union-Find
 |  |
 | ------- |
+| [0130-surrounded-regions](https://github.com/latikaray/my_leetcode_log/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/latikaray/my_leetcode_log/tree/master/0200-number-of-islands) |
 | [2685-count-the-number-of-complete-components](https://github.com/latikaray/my_leetcode_log/tree/master/2685-count-the-number-of-complete-components) |
 ## Database
