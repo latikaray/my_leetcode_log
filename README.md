@@ -103,6 +103,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/latikaray/my_leetcode_log/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/latikaray/my_leetcode_log/tree/master/0085-maximal-rectangle) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/latikaray/https-github.com-latikaray-my_leetcode_log/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0118-pascals-triangle](https://github.com/latikaray/my_leetcode_log/tree/master/0118-pascals-triangle) |
 | [0139-word-break](https://github.com/latikaray/my_leetcode_log/tree/master/0139-word-break) |
@@ -160,6 +161,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0063-unique-paths-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/latikaray/my_leetcode_log/tree/master/0064-minimum-path-sum) |
 | [0070-climbing-stairs](https://github.com/latikaray/my_leetcode_log/tree/master/0070-climbing-stairs) |
+| [0085-maximal-rectangle](https://github.com/latikaray/my_leetcode_log/tree/master/0085-maximal-rectangle) |
 | [0118-pascals-triangle](https://github.com/latikaray/my_leetcode_log/tree/master/0118-pascals-triangle) |
 | [0139-word-break](https://github.com/latikaray/my_leetcode_log/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/latikaray/my_leetcode_log/tree/master/0152-maximum-product-subarray) |
@@ -179,6 +181,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0063-unique-paths-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/latikaray/my_leetcode_log/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/latikaray/my_leetcode_log/tree/master/0073-set-matrix-zeroes) |
+| [0085-maximal-rectangle](https://github.com/latikaray/my_leetcode_log/tree/master/0085-maximal-rectangle) |
 | [0200-number-of-islands](https://github.com/latikaray/my_leetcode_log/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0240-search-a-2d-matrix-ii) |
 | [0741-cherry-pickup](https://github.com/latikaray/my_leetcode_log/tree/master/0741-cherry-pickup) |
@@ -196,6 +199,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/latikaray/my_leetcode_log/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/latikaray/my_leetcode_log/tree/master/0085-maximal-rectangle) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/latikaray/my_leetcode_log/tree/master/0114-flatten-binary-tree-to-linked-list) |
 ## Two Pointers
 |  |
@@ -337,6 +341,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 |  |
 | ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/latikaray/my_leetcode_log/tree/master/0084-largest-rectangle-in-histogram) |
+| [0085-maximal-rectangle](https://github.com/latikaray/my_leetcode_log/tree/master/0085-maximal-rectangle) |
 ## Queue
 |  |
 | ------- |
