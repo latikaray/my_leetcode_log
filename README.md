@@ -97,6 +97,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0057-insert-interval](https://github.com/latikaray/my_leetcode_log/tree/master/0057-insert-interval) |
 | [0063-unique-paths-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/latikaray/my_leetcode_log/tree/master/0064-minimum-path-sum) |
+| [0068-text-justification](https://github.com/latikaray/my_leetcode_log/tree/master/0068-text-justification) |
 | [0073-set-matrix-zeroes](https://github.com/latikaray/my_leetcode_log/tree/master/0073-set-matrix-zeroes) |
 | [0084-largest-rectangle-in-histogram](https://github.com/latikaray/my_leetcode_log/tree/master/0084-largest-rectangle-in-histogram) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/latikaray/https-github.com-latikaray-my_leetcode_log/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
@@ -307,6 +308,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | ------- |
 | [0014-longest-common-prefix](https://github.com/latikaray/my_leetcode_log/tree/master/0014-longest-common-prefix) |
 | [0049-group-anagrams](https://github.com/latikaray/my_leetcode_log/tree/master/0049-group-anagrams) |
+| [0068-text-justification](https://github.com/latikaray/my_leetcode_log/tree/master/0068-text-justification) |
 | [0139-word-break](https://github.com/latikaray/my_leetcode_log/tree/master/0139-word-break) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/latikaray/my_leetcode_log/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0763-partition-labels](https://github.com/latikaray/my_leetcode_log/tree/master/0763-partition-labels) |
@@ -354,6 +356,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/latikaray/my_leetcode_log/tree/master/0054-spiral-matrix) |
+| [0068-text-justification](https://github.com/latikaray/my_leetcode_log/tree/master/0068-text-justification) |
 ## Trie
 |  |
 | ------- |
