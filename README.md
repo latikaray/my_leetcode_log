@@ -89,6 +89,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0040-combination-sum-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0040-combination-sum-ii) |
 | [0041-first-missing-positive](https://github.com/latikaray/my_leetcode_log/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0045-jump-game-ii) |
+| [0047-permutations-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/latikaray/my_leetcode_log/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/latikaray/my_leetcode_log/tree/master/0054-spiral-matrix) |
 | [0055-jump-game](https://github.com/latikaray/my_leetcode_log/tree/master/0055-jump-game) |
@@ -224,6 +225,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | ------- |
 | [0016-3sum-closest](https://github.com/latikaray/my_leetcode_log/tree/master/0016-3sum-closest) |
 | [0018-4sum](https://github.com/latikaray/my_leetcode_log/tree/master/0018-4sum) |
+| [0047-permutations-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/latikaray/my_leetcode_log/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/latikaray/my_leetcode_log/tree/master/0056-merge-intervals) |
 | [0148-sort-list](https://github.com/latikaray/my_leetcode_log/tree/master/0148-sort-list) |
@@ -388,6 +390,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | ------- |
 | [0037-sudoku-solver](https://github.com/latikaray/my_leetcode_log/tree/master/0037-sudoku-solver) |
 | [0040-combination-sum-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0040-combination-sum-ii) |
+| [0047-permutations-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0047-permutations-ii) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/latikaray/my_leetcode_log/tree/master/3348-smallest-divisible-digit-product-ii) |
 ## Ordered Set
 |  |
