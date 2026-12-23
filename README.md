@@ -118,6 +118,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/latikaray/my_leetcode_log/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0130-surrounded-regions](https://github.com/latikaray/my_leetcode_log/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/latikaray/my_leetcode_log/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/latikaray/my_leetcode_log/tree/master/0135-candy) |
 | [0139-word-break](https://github.com/latikaray/my_leetcode_log/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/latikaray/my_leetcode_log/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/latikaray/my_leetcode_log/tree/master/0169-majority-element) |
@@ -241,6 +242,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0055-jump-game](https://github.com/latikaray/my_leetcode_log/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/latikaray/my_leetcode_log/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/latikaray/my_leetcode_log/tree/master/0135-candy) |
 | [0763-partition-labels](https://github.com/latikaray/my_leetcode_log/tree/master/0763-partition-labels) |
 | [2029-stone-game-ix](https://github.com/latikaray/my_leetcode_log/tree/master/2029-stone-game-ix) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/latikaray/my_leetcode_log/tree/master/3348-smallest-divisible-digit-product-ii) |
