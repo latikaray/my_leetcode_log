@@ -84,6 +84,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0018-4sum](https://github.com/latikaray/my_leetcode_log/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/latikaray/my_leetcode_log/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/latikaray/my_leetcode_log/tree/master/0031-next-permutation) |
+| [0036-valid-sudoku](https://github.com/latikaray/my_leetcode_log/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/latikaray/my_leetcode_log/tree/master/0041-first-missing-positive) |
 | [0045-jump-game-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0045-jump-game-ii) |
 | [0049-group-anagrams](https://github.com/latikaray/my_leetcode_log/tree/master/0049-group-anagrams) |
@@ -118,6 +119,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 ## Hash Table
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/latikaray/my_leetcode_log/tree/master/0036-valid-sudoku) |
 | [0041-first-missing-positive](https://github.com/latikaray/my_leetcode_log/tree/master/0041-first-missing-positive) |
 | [0049-group-anagrams](https://github.com/latikaray/my_leetcode_log/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/latikaray/my_leetcode_log/tree/master/0073-set-matrix-zeroes) |
@@ -160,6 +162,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 ## Matrix
 |  |
 | ------- |
+| [0036-valid-sudoku](https://github.com/latikaray/my_leetcode_log/tree/master/0036-valid-sudoku) |
 | [0054-spiral-matrix](https://github.com/latikaray/my_leetcode_log/tree/master/0054-spiral-matrix) |
 | [0064-minimum-path-sum](https://github.com/latikaray/my_leetcode_log/tree/master/0064-minimum-path-sum) |
 | [0073-set-matrix-zeroes](https://github.com/latikaray/my_leetcode_log/tree/master/0073-set-matrix-zeroes) |
