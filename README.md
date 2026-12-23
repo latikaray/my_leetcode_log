@@ -104,6 +104,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0081-search-in-rotated-sorted-array-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0081-search-in-rotated-sorted-array-ii) |
 | [0084-largest-rectangle-in-histogram](https://github.com/latikaray/my_leetcode_log/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/latikaray/my_leetcode_log/tree/master/0085-maximal-rectangle) |
+| [0088-merge-sorted-array](https://github.com/latikaray/my_leetcode_log/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/latikaray/https-github.com-latikaray-my_leetcode_log/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0118-pascals-triangle](https://github.com/latikaray/my_leetcode_log/tree/master/0118-pascals-triangle) |
 | [0139-word-break](https://github.com/latikaray/my_leetcode_log/tree/master/0139-word-break) |
@@ -209,6 +210,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0026-remove-duplicates-from-sorted-array](https://github.com/latikaray/my_leetcode_log/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0031-next-permutation](https://github.com/latikaray/my_leetcode_log/tree/master/0031-next-permutation) |
 | [0080-remove-duplicates-from-sorted-array-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0080-remove-duplicates-from-sorted-array-ii) |
+| [0088-merge-sorted-array](https://github.com/latikaray/my_leetcode_log/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/latikaray/my_leetcode_log/tree/master/0148-sort-list) |
 | [0189-rotate-array](https://github.com/latikaray/my_leetcode_log/tree/master/0189-rotate-array) |
 | [0295-find-median-from-data-stream](https://github.com/latikaray/my_leetcode_log/tree/master/0295-find-median-from-data-stream) |
@@ -241,6 +243,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0047-permutations-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0047-permutations-ii) |
 | [0049-group-anagrams](https://github.com/latikaray/my_leetcode_log/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/latikaray/my_leetcode_log/tree/master/0056-merge-intervals) |
+| [0088-merge-sorted-array](https://github.com/latikaray/my_leetcode_log/tree/master/0088-merge-sorted-array) |
 | [0148-sort-list](https://github.com/latikaray/my_leetcode_log/tree/master/0148-sort-list) |
 | [0169-majority-element](https://github.com/latikaray/my_leetcode_log/tree/master/0169-majority-element) |
 | [0295-find-median-from-data-stream](https://github.com/latikaray/my_leetcode_log/tree/master/0295-find-median-from-data-stream) |
