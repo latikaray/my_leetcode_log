@@ -122,6 +122,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0137-single-number-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/latikaray/my_leetcode_log/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0140-word-break-ii) |
+| [0149-max-points-on-a-line](https://github.com/latikaray/my_leetcode_log/tree/master/0149-max-points-on-a-line) |
 | [0152-maximum-product-subarray](https://github.com/latikaray/my_leetcode_log/tree/master/0152-maximum-product-subarray) |
 | [0169-majority-element](https://github.com/latikaray/my_leetcode_log/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/latikaray/my_leetcode_log/tree/master/0189-rotate-array) |
@@ -155,6 +156,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 | [0139-word-break](https://github.com/latikaray/my_leetcode_log/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/latikaray/my_leetcode_log/tree/master/0140-word-break-ii) |
 | [0146-lru-cache](https://github.com/latikaray/my_leetcode_log/tree/master/0146-lru-cache) |
+| [0149-max-points-on-a-line](https://github.com/latikaray/my_leetcode_log/tree/master/0149-max-points-on-a-line) |
 | [0169-majority-element](https://github.com/latikaray/my_leetcode_log/tree/master/0169-majority-element) |
 | [0347-top-k-frequent-elements](https://github.com/latikaray/my_leetcode_log/tree/master/0347-top-k-frequent-elements) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/latikaray/my_leetcode_log/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -315,6 +317,7 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/latikaray/my_leetcode_log/tree/master/0070-climbing-stairs) |
+| [0149-max-points-on-a-line](https://github.com/latikaray/my_leetcode_log/tree/master/0149-max-points-on-a-line) |
 | [0189-rotate-array](https://github.com/latikaray/my_leetcode_log/tree/master/0189-rotate-array) |
 | [0279-perfect-squares](https://github.com/latikaray/my_leetcode_log/tree/master/0279-perfect-squares) |
 | [2029-stone-game-ix](https://github.com/latikaray/my_leetcode_log/tree/master/2029-stone-game-ix) |
@@ -474,4 +477,16 @@ This repository serves as a record of my problem-solving journey on LeetCode. It
 |  |
 | ------- |
 | [0037-sudoku-solver](https://github.com/latikaray/my_leetcode_log/tree/master/0037-sudoku-solver) |
+## Geometry
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/latikaray/my_leetcode_log/tree/master/0149-max-points-on-a-line) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/latikaray/my_leetcode_log/tree/master/0149-max-points-on-a-line) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0149-max-points-on-a-line](https://github.com/latikaray/my_leetcode_log/tree/master/0149-max-points-on-a-line) |
 <!---LeetCode Topics End-->
